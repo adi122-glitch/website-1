@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIST Glazing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="logo.png" alt="MIST logo">
+        </div>
+        <nav class="nav-menu">
+            <button class="nav-button active" data-page="home">Home</button>
+            <button class="nav-button" data-page="glazing">Glazing MIST</button>
+            <button class="nav-button" data-page="about">About Us</button>
+        </nav>
+    </header>
+
+    <main class="content">
+        <div id="home-page" class="page-content active">
+            <section class="image-gallery">
+                <div class="image-card">
+                    <div class="placeholder-image">image 1</div>
+                    <p class="image-description">Image description</p>
+                </div>
+                <div class="image-card">
+                    <div class="placeholder-image">image 2</div>
+                    <p class="image-description">Image description</p>
+                </div>
+                <div class="image-card">
+                    <div class="placeholder-image">image 3</div>
+                    <p class="image-description">Image description</p>
+                </div>
+            </section>
+            <section class="interactive-section">
+                <div class="button-container">
+                    <button id="toggleButton" class="click-button">
+                        click me
+                        <div class="triangle"></div>
+                    </button>
+                    <span id="message" class="hidden-message">YOU CLICKED THE BUTTON YAYYY!!!</span>
+                </div>
+            </section>
+        </div>
+
+        <div id="glazing-page" class="page-content">
+            <div class="center-content">
+                <h2 class="large-logo">MIST Glaze</h2>
+                <div class="glazing-text">
+                    <p>At MIST, Manipal’s very own cybersecurity club, we believe hacking isn’t just about breaking code—it’s about breaking limits. From capture-the-flag battles to mystery challenges that make you question every “secure” Wi-Fi you’ve ever joined, MIST is where curious minds sharpen their skills. Whether you’re a total beginner or someone who dreams in Python scripts, we’ll help you dive into the world of cyber defense with workshops, competitions, and plenty of hands-on action.</p>
+                    <p>And hey, we’re not just a club—we’re a vibe. MIST is the squad that laughs over failed exploits, memes through late-night debugging, and celebrates every tiny victory like a big breach. We’re here to glaze the serious world of cybersecurity with fun, energy, and just the right amount of chaos. So if you’ve ever wanted to channel your inner hacker (the cool, ethical kind), MIST is where you plug in.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="about-page" class="page-content">
+            <div class="center-button-container">
+                <button id="alertButton" class="alert-button">press me pls</button>
+                <p class="button-info">clicking on this button shows your name, registration number and phone number in a JS alert</p>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
